@@ -26,8 +26,8 @@ API_HASH = getenv("API_HASH")
 BOT_TOKEN = getenv("BOT_TOKEN")
 
 # Bot and owner info
-OWNER_USERNAME = getenv("OWNER_USERNAME", "@II_ROYALENTRY1128_II")
-BOT_USERNAME = getenv("BOT_USERNAME", "@Queenhoneybot")
+OWNER_USERNAME = getenv("OWNER_USERNAME", "@Brucerich12")
+BOT_USERNAME = getenv("BOT_USERNAME", "@DoomAudiobot")
 BOT_NAME = getenv("BOT_NAME", "queen")
 ASSUSERNAME = getenv("ASSUSERNAME", "queen music")
 
